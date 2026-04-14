@@ -1,0 +1,139 @@
+.register-wrapper {
+  flex: 1;
+  width: 100%;
+  min-height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 20px;
+  margin: 0;
+  background: radial-gradient(circle at 20% 30%, #00c6ff, transparent 40%),
+              radial-gradient(circle at 80% 70%, #0072ff, transparent 40%),
+              #0f172a;
+  box-sizing: border-box;
+}
+
+.register-card {
+  width: 100%;
+  max-width: 650px;
+  padding: 45px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.06);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+  color: #fff;
+  animation: fadeUp 0.6s ease;
+  transition: 0.4s ease;
+}
+
+.register-card h2 {
+  text-align: center;
+  margin-bottom: 35px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  font-size: 24px;
+  color: #ffffff;
+}
+
+.register-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.register-card input,
+.register-card textarea {
+  width: 100%;
+  padding: 14px 16px;
+  margin-bottom: 18px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  background: rgba(255, 255, 255, 0.08);
+  color: white;
+  font-size: 14px;
+  outline: none;
+  transition: 0.3s ease;
+  resize: none;
+  box-sizing: border-box;
+}
+
+.register-card input::placeholder,
+.register-card textarea::placeholder {
+  color: rgba(255, 255, 255, 0.65);
+}
+
+.register-card input:focus,
+.register-card textarea:focus {
+  border: 1px solid #00ffff;
+  box-shadow: 0 0 15px rgba(0, 255, 255, 0.45);
+  background: rgba(255, 255, 255, 0.12);
+}
+
+.register-btn {
+  width: 100%;
+  padding: 14px;
+  margin-top: 8px;
+  border-radius: 30px;
+  border: none;
+  font-weight: 700;
+  font-size: 15px;
+  letter-spacing: 0.5px;
+  background: linear-gradient(45deg, #00ffff, #0072ff, #6a00ff);
+  color: #000;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.register-btn:hover {
+  transform: scale(1.02);
+  box-shadow: 0 0 25px rgba(0, 255, 255, 0.7);
+}
+
+.register-btn:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(40px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ========== Responsive ========== */
+
+@media (max-width: 768px) {
+  .register-wrapper {
+    padding: 20px 14px;
+    align-items: flex-start;
+  }
+
+  .register-card {
+    padding: 28px 18px;
+    margin-top: 20px;
+  }
+
+  .register-card h2 {
+    font-size: 20px;
+    margin-bottom: 24px;
+  }
+
+  .register-card input,
+  .register-card textarea {
+    font-size: 13px;
+    padding: 12px 13px;
+  }
+
+  .register-btn {
+    font-size: 14px;
+    padding: 12px;
+  }
+}

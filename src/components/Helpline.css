@@ -1,0 +1,138 @@
+/* Page background */
+.helpline-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #dff5f0 , #eefaf7);
+  padding-top: 40px;
+  padding-bottom: 60px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Card style for the form container */
+.helpline-card {
+  background:linear-gradient(135deg, #dff5f0 , #eefaf7) ;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+  padding: 35px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.helpline-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgba(0,0,0,0.12);
+}
+
+/* Title */
+.helpline-title {
+  font-weight: 700;
+  color: #222;
+  letter-spacing: 0.5px;
+}
+
+/* Description text */
+.helpline-text {
+  color: #666;
+  font-size: 15px;
+  margin-bottom: 25px;
+}
+
+/* Input fields */
+.helpline-card input,
+.helpline-card textarea {
+  border-radius: 10px;
+  border: 1px solid #e2e6ea;
+  padding: 10px 12px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.helpline-card input:focus,
+.helpline-card textarea:focus {
+  border-color: #ff5b5b;
+  box-shadow: 0 0 0 2px rgba(255,91,91,0.15);
+}
+
+/* Rescue button */
+.rescue-btn {
+  background: linear-gradient(135deg, #ff4b4b, #ff7a7a);
+  border: none;
+  border-radius: 999px;
+  font-weight: 600;
+  letter-spacing: 0.3px;
+  padding: 12px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.rescue-btn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(255,75,75,0.35);
+}
+
+/* Emergency call button */
+.call-btn {
+  background: #22c55e;
+  border-radius: 999px;
+  padding: 10px 20px;
+  font-weight: 600;
+  color: #fff;
+  text-decoration: none;
+  display: inline-block;
+  animation: pulse 1.8s infinite;
+}
+
+.call-btn:hover {
+  background: #1db354;
+}
+
+/* Pulse animation */
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(34,197,94,0.6);
+  }
+  70% {
+    box-shadow: 0 0 0 12px rgba(34,197,94,0);
+  }
+  100% {
+    box-shadow: 0 0 0 0 rgba(34,197,94,0);
+  }
+}
+/* floating paw style */
+.paw {
+  position: absolute;
+  font-size: 30px;
+  opacity: 0.15;
+  animation: floatPaw 10s infinite linear;
+}
+
+/* different positions */
+.paw1 {
+  top: 20%;
+  left: 10%;
+}
+
+.paw2 {
+  top: 50%;
+  left: 80%;
+}
+
+.paw3 {
+  top: 70%;
+  left: 30%;
+}
+
+.paw4 {
+  top: 35%;
+  left: 60%;
+}
+
+/* floating animation */
+@keyframes floatPaw {
+  0% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+  100% {
+    transform: translateY(0px);
+  }
+}
